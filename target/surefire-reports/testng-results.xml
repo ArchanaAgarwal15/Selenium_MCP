@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-23T12:43:26 IST" name="Formy Data Driven Suite" finished-at="2026-01-23T12:43:38 IST" duration-ms="12335">
+    <groups>
+    </groups>
+    <test started-at="2026-01-23T12:43:26 IST" name="Form Tests" finished-at="2026-01-23T12:43:38 IST" duration-ms="12335">
+      <class name="com.example.tests.FormTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:27 IST" name="setUp" finished-at="2026-01-23T12:43:28 IST" duration-ms="1868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitForm_shouldShowSuccess(com.example.framework.model.FormData)[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:28 IST" name="submitForm_shouldShowSuccess" data-provider="formData" finished-at="2026-01-23T12:43:32 IST" duration-ms="3660" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.example.framework.model.FormData@6ec65b5e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitForm_shouldShowSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:32 IST" name="tearDown" finished-at="2026-01-23T12:43:32 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:32 IST" name="setUp" finished-at="2026-01-23T12:43:33 IST" duration-ms="1002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitForm_shouldShowSuccess(com.example.framework.model.FormData)[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:33 IST" name="submitForm_shouldShowSuccess" data-provider="formData" finished-at="2026-01-23T12:43:37 IST" duration-ms="3160" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[com.example.framework.model.FormData@2ec3633f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitForm_shouldShowSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:37 IST" name="tearDown" finished-at="2026-01-23T12:43:37 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:37 IST" name="setUp" finished-at="2026-01-23T12:43:38 IST" duration-ms="873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="writeResults()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:38 IST" name="writeResults" finished-at="2026-01-23T12:43:38 IST" depends-on-methods="com.example.tests.FormTest.submitForm_shouldShowSuccess" duration-ms="308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- writeResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.tests.FormTest@37afeb11]" started-at="2026-01-23T12:43:38 IST" name="tearDown" finished-at="2026-01-23T12:43:38 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.tests.FormTest -->
+    </test> <!-- Form Tests -->
+  </suite> <!-- Formy Data Driven Suite -->
+</testng-results>
